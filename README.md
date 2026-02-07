@@ -20,7 +20,7 @@ At a high level, completing each challenge involves the following steps:
 6. Ask for help if necessary.
 7. Upon completion, review your work.
 8. Deploy your work on available hosting platforms.
-9. Submit your work and share it with the world!
+9. Submit your work and share it with the world!,
 
 ### Starter code
 
